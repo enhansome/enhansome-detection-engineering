@@ -19,7 +19,7 @@
             "open_issues": 3,
             "owner": "palantir",
             "repo": "alerting-detection-strategy-framework",
-            "stars": 935,
+            "stars": 937,
             "topics": [
               "octo-correct-managed"
             ]
@@ -175,11 +175,11 @@
             "id": 77276660,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-25T15:34:00Z",
-            "open_issues": 393,
+            "last_commit": "2026-11-28T02:07:21Z",
+            "open_issues": 402,
             "owner": "SigmaHQ",
             "repo": "sigma",
-            "stars": 11589,
+            "stars": 11601,
             "topics": [
               "elasticsearch",
               "ids",
@@ -206,11 +206,11 @@
             "id": 273084758,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T19:07:49Z",
-            "open_issues": 302,
+            "last_commit": "2026-11-28T18:57:57Z",
+            "open_issues": 303,
             "owner": "elastic",
             "repo": "detection-rules",
-            "stars": 3007,
+            "stars": 3009,
             "topics": [
               "threat-detection",
               "threat-hunting"
@@ -234,7 +234,7 @@
             "open_issues": 0,
             "owner": "Bert-JanP",
             "repo": "Hunting-Queries-Detection-Rules",
-            "stars": 1782,
+            "stars": 1783,
             "topics": [
               "azure",
               "blueteam",
@@ -267,8 +267,8 @@
             "id": 162346001,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T13:46:22Z",
-            "open_issues": 43,
+            "last_commit": "2026-11-28T18:53:04Z",
+            "open_issues": 49,
             "owner": "splunk",
             "repo": "security_content",
             "stars": 1741,
@@ -300,7 +300,7 @@
             "open_issues": 6,
             "owner": "elastic",
             "repo": "protections-artifacts",
-            "stars": 1519,
+            "stars": 1520,
             "topics": []
           },
           "first_seen": "2026-08-28T21:27:33.500Z"
@@ -321,7 +321,7 @@
             "open_issues": 6,
             "owner": "elastic",
             "repo": "protections-artifacts",
-            "stars": 1519,
+            "stars": 1520,
             "topics": []
           },
           "first_seen": "2026-08-28T21:27:33.500Z"
@@ -342,7 +342,7 @@
             "open_issues": 6,
             "owner": "elastic",
             "repo": "protections-artifacts",
-            "stars": 1519,
+            "stars": 1520,
             "topics": []
           },
           "first_seen": "2026-08-28T21:27:33.500Z"
@@ -406,11 +406,11 @@
             "id": 1176619039,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T16:38:49Z",
+            "last_commit": "2026-11-28T15:31:59Z",
             "open_issues": 48,
             "owner": "Agent-Threat-Rule",
             "repo": "agent-threat-rules",
-            "stars": 444,
+            "stars": 445,
             "topics": [
               "agent-security",
               "agent-threat-rules",
@@ -502,8 +502,8 @@
             "id": 1154854390,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-27T19:56:08Z",
-            "open_issues": 42,
+            "last_commit": "2026-11-28T17:59:52Z",
+            "open_issues": 27,
             "owner": "timescale",
             "repo": "rsigma",
             "stars": 200,
@@ -732,11 +732,11 @@
             "id": 60705895,
             "language": null,
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T13:30:35Z",
+            "last_commit": "2026-11-28T12:43:28Z",
             "open_issues": 2,
             "owner": "logpai",
             "repo": "loghub",
-            "stars": 2927,
+            "stars": 2928,
             "topics": [
               "anomaly-detection",
               "datasets",
@@ -977,7 +977,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T20:02:58.830Z",
+    "last_updated": "2026-11-28T18:59:33.043Z",
     "original_repository_info": {
       "archived": false,
       "description": "Detection Engineering is a tactical function of a cybersecurity defense program that involves the design, implementation, and operation of detective controls with the goal of proactively identifying malicious or unauthorized activity before it negatively impacts an individual or an organization.",
@@ -986,7 +986,7 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-11-23T13:57:18Z",
-      "open_issues": 3,
+      "open_issues": 4,
       "owner": "infosecB",
       "repo": "awesome-detection-engineering",
       "stars": 1407,
